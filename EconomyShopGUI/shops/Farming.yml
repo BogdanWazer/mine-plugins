@@ -1,0 +1,50 @@
+pages:
+  page1:
+    gui-rows: 4
+    title: 'ꜰᴀʀᴍɪɴɢ'
+    items:
+      '1':
+        material: SUGAR_CANE
+        buy: 250.0
+        sell: 30
+        slot: 10
+      '2':
+        material: BAMBOO
+        buy: 250.0
+        sell: 10
+        slot: 11
+      '3':
+        material: CACTUS
+        buy: 250.0
+        sell: 25
+        slot: 12
+      '4':
+        material: SEA_PICKLE
+        buy: 270.0
+        sell: 20
+        slot: 13
+      '5':
+        material: KELP
+        buy: 75.0
+        sell: 10
+        slot: 14
+      '6':
+        material: SWEET_BERRIES
+        buy: 350
+        sell: 20
+        slot: 15
+      '7':
+        material: PUMPKIN
+        buy: 250.0
+        sell: 30
+        slot: 16
+      '8':
+        material: MELON
+        buy: 250.0
+        sell: 25
+        slot: 17
+      '9':
+        material: WHEAT
+        buy: 150.0
+        sell: 25
+        slot: 18

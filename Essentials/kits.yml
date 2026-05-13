@@ -1,0 +1,14 @@
+kits:
+  starter:
+    delay: 86400
+    items:
+    - wooden_sword 1
+    - wooden_pickaxe 1
+    - wooden_axe 1
+    - wooden_shovel 1
+    - wooden_hoe 1
+    - bread 16
+    - leather_boots 1 color:10511680
+    - leather_leggings 1 color:10511680
+    - leather_chestplate 1 color:10511680
+    - leather_helmet 1 color:10511680

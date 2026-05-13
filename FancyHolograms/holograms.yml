@@ -1,0 +1,764 @@
+version: 2 # DO NOT CHANGE
+holograms:
+  discord:
+    type: TEXT
+    location:
+      world: world
+      x: -19.5
+      y: 70.12000274658203
+      z: 49.5
+      yaw: -90.15967
+      pitch: -0.35736054
+    visibility_distance: 48
+    visibility: ALL
+    persistent: true
+    linkedNpc: discord
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#E5129D&l☆ DISCORD ☆'
+    - '&7ꜱᴇʀᴠᴇʀ ɴᴘᴄ'
+    - '&r'
+    - /discord
+    - '&#CB2D3E↓ᴄʟɪᴄᴋ ᴍᴇ↓'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  tutorial:
+    type: TEXT
+    location:
+      world: world
+      x: 5.5
+      y: 70.12000274658203
+      z: 39.5
+      yaw: 45.013
+      pitch: 0.74999464
+    visibility_distance: 48
+    visibility: ALL
+    persistent: true
+    linkedNpc: tutorial
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#828DBC&l☄ GETTING STARTED ☄'
+    - '&7ꜱᴇʀᴠᴇʀ ɴᴘᴄ'
+    - '&r'
+    - /tutorial
+    - '&#CB2D3E↓ᴄʟɪᴄᴋ ᴍᴇ↓'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  shop:
+    type: TEXT
+    location:
+      world: world
+      x: -4.5
+      y: 70.12000274658203
+      z: 24.5
+      yaw: 0.30395508
+      pitch: -0.15002488
+    visibility_distance: 48
+    visibility: ALL
+    persistent: true
+    linkedNpc: shop
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#7A85E7&l🏹 MARKET 🏹'
+    - '&7ꜱᴇʀᴠᴇʀ ɴᴘᴄ'
+    - '&r'
+    - /shop
+    - '&#CB2D3E↓ᴄʟɪᴄᴋ ᴍᴇ↓'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  ah:
+    type: TEXT
+    location:
+      world: world
+      x: 5.5
+      y: 70.12000274658203
+      z: 24.5
+      yaw: -9.765625E-4
+      pitch: -0.4500361
+    visibility_distance: 48
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#ffa4bf&l🔱 AUCTION HOUSE 🔱'
+    - '&7ꜱᴇʀᴠᴇʀ ɴᴘᴄ'
+    - '&r'
+    - /ah
+    - '&#CB2D3E↓ᴄʟɪᴄᴋ ᴍᴇ↓'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+    linkedNpc: ah
+  teams:
+    type: TEXT
+    location:
+      world: world
+      x: 16.5
+      y: 70.12000274658203
+      z: 28.5
+      yaw: 45.17505
+      pitch: -0.93292755
+    visibility_distance: 48
+    visibility: ALL
+    persistent: true
+    linkedNpc: teams
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#649672&l🧪 TEAMS 🧪'
+    - '&7ꜱᴇʀᴠᴇʀ ɴᴘᴄ'
+    - '&r'
+    - /teams
+    - '&#CB2D3E↓ᴄʟɪᴄᴋ ᴍᴇ↓'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  warps:
+    type: TEXT
+    location:
+      world: world
+      x: -15.5
+      y: 70.12000274658203
+      z: 28.5
+      yaw: -45.57666
+      pitch: 0.41708136
+    visibility_distance: 48
+    visibility: ALL
+    persistent: true
+    linkedNpc: warps
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#c36713&l🎣 WARPS 🎣'
+    - '&7ꜱᴇʀᴠᴇʀ ɴᴘᴄ'
+    - '&r'
+    - /warps
+    - '&#CB2D3E↓ᴄʟɪᴄᴋ ᴍᴇ↓'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  bounty:
+    type: TEXT
+    location:
+      world: world
+      x: -19.5
+      y: 70.12000274658203
+      z: 39.5
+      yaw: -91.47217
+      pitch: -0.032963306
+    visibility_distance: 48
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#9b1F52&l🪓 BOUNTIES 🪓'
+    - '&7ꜱᴇʀᴠᴇʀ ɴᴘᴄ'
+    - '&r'
+    - /bounties
+    - '&#CB2D3E↓ᴄʟɪᴄᴋ ᴍᴇ↓'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  rtp:
+    type: TEXT
+    location:
+      world: world
+      x: -4.5
+      y: 70.12000274658203
+      z: 39.5
+      yaw: -44.401367
+      pitch: -2.4573398
+    visibility_distance: 48
+    visibility: ALL
+    persistent: true
+    linkedNpc: rtp
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#fc4004&l☄ RTP ☄'
+    - '&7ꜱᴇʀᴠᴇʀ ɴᴘᴄ'
+    - '&r'
+    - /rtp
+    - '&#CB2D3E↓ᴄʟɪᴄᴋ ᴍᴇ↓'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  settings:
+    type: TEXT
+    location:
+      world: world
+      x: 20.5
+      y: 70.12000274658203
+      z: 49.5
+      yaw: 90.522156
+      pitch: -0.6996531
+    visibility_distance: 48
+    visibility: ALL
+    persistent: true
+    linkedNpc: settings
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#90e8c7&l⛏ SETTINGS ⛏'
+    - '&7ꜱᴇʀᴠᴇʀ ɴᴘᴄ'
+    - '&r'
+    - /settings
+    - '&#CB2D3E↓ᴄʟɪᴄᴋ ᴍᴇ↓'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  Balance_Leaderboard:
+    type: TEXT
+    location:
+      world: world
+      x: -36.5
+      y: 67.5
+      z: 46.5
+      yaw: -180.0
+      pitch: 0.0
+    visibility_distance: 48
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#46FF64&lᴛᴏᴘ ʙᴀʟᴀɴᴄᴇs'
+    - '&r'
+    - '&#46FF64#1 &7| &f%ajlb_lb_vault_eco_balance_commas_1_alltime_name%: &#46FF64$%ajlb_lb_vault_eco_balance_commas_1_alltime_value%'
+    - '&#46FF64#2 &7| &f%ajlb_lb_vault_eco_balance_commas_2_alltime_name%: &#46FF64$%ajlb_lb_vault_eco_balance_commas_2_alltime_value%'
+    - '&#46FF64#3 &7| &f%ajlb_lb_vault_eco_balance_commas_3_alltime_name%: &#46FF64$%ajlb_lb_vault_eco_balance_commas_3_alltime_value%'
+    - '&#46FF64#4 &7| &f%ajlb_lb_vault_eco_balance_commas_4_alltime_name%: &#46FF64$%ajlb_lb_vault_eco_balance_commas_4_alltime_value%'
+    - '&#46FF64#5 &7| &f%ajlb_lb_vault_eco_balance_commas_5_alltime_name%: &#46FF64$%ajlb_lb_vault_eco_balance_commas_5_alltime_value%'
+    - '&#46FF64#6 &7| &f%ajlb_lb_vault_eco_balance_commas_6_alltime_name%: &#46FF64$%ajlb_lb_vault_eco_balance_commas_6_alltime_value%'
+    - '&#46FF64#7 &7| &f%ajlb_lb_vault_eco_balance_commas_7_alltime_name%: &#46FF64$%ajlb_lb_vault_eco_balance_commas_7_alltime_value%'
+    - '&#46FF64#8 &7| &f%ajlb_lb_vault_eco_balance_commas_8_alltime_name%: &#46FF64$%ajlb_lb_vault_eco_balance_commas_8_alltime_value%'
+    - '&#46FF64#9 &7| &f%ajlb_lb_vault_eco_balance_commas_9_alltime_name%: &#46FF64$%ajlb_lb_vault_eco_balance_commas_9_alltime_value%'
+    - '&#46FF64#10 &7| &f%ajlb_lb_vault_eco_balance_commas_10_alltime_name%: &#46FF64$%ajlb_lb_vault_eco_balance_commas_10_alltime_value%'
+    - '&r'
+    - '&#46FF64#%ajlb_position_vault_eco_balance_commas_alltime% &7| &f%player_name%:
+      &#46FF64$%ajlb_value_vault_eco_balance_commas_alltime%'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 1000
+    background: transparent
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    billboard: fixed
+  
+  death_leaderboard:
+    type: TEXT
+    location:
+      world: world
+      x: -40.5
+      y: 67.5
+      z: 47.5
+      yaw: -180.0
+      pitch: 0.0
+    visibility_distance: 48
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#FF3636&lᴛᴏᴘ ᴅᴇᴀᴛʜs'
+    - '&r'
+    - '&#FF3636#1 &7| &f%ajlb_lb_statistic_deaths_1_alltime_name%: &#FF3636%ajlb_lb_statistic_deaths_1_alltime_value%
+      ☠'
+    - '&#FF3636#2 &7| &f%ajlb_lb_statistic_deaths_2_alltime_name%: &#FF3636%ajlb_lb_statistic_deaths_2_alltime_value%
+      ☠'
+    - '&#FF3636#3 &7| &f%ajlb_lb_statistic_deaths_3_alltime_name%: &#FF3636%ajlb_lb_statistic_deaths_3_alltime_value%
+      ☠'
+    - '&#FF3636#4 &7| &f%ajlb_lb_statistic_deaths_4_alltime_name%: &#FF3636%ajlb_lb_statistic_deaths_4_alltime_value%
+      ☠'
+    - '&#FF3636#5 &7| &f%ajlb_lb_statistic_deaths_5_alltime_name%: &#FF3636%ajlb_lb_statistic_deaths_5_alltime_value%
+      ☠'
+    - '&#FF3636#6 &7| &f%ajlb_lb_statistic_deaths_6_alltime_name%: &#FF3636%ajlb_lb_statistic_deaths_6_alltime_value%
+      ☠'
+    - '&#FF3636#7 &7| &f%ajlb_lb_statistic_deaths_7_alltime_name%: &#FF3636%ajlb_lb_statistic_deaths_7_alltime_value%
+      ☠'
+    - '&#FF3636#8 &7| &f%ajlb_lb_statistic_deaths_8_alltime_name%: &#FF3636%ajlb_lb_statistic_deaths_8_alltime_value%
+      ☠'
+    - '&#FF3636#9 &7| &f%ajlb_lb_statistic_deaths_9_alltime_name%: &#FF3636%ajlb_lb_statistic_deaths_9_alltime_value%
+      ☠'
+    - '&#FF3636#10 &7| &f%ajlb_lb_statistic_deaths_10_alltime_name%: &#FF3636%ajlb_lb_statistic_deaths_10_alltime_value%
+      ☠'
+    - '&r'
+    - '&#FF3636#%ajlb_position_statistic_deaths_alltime% &7| &f%player_name%: &#FF3636%ajlb_value_statistic_deaths_alltime%
+      ☠'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 5000
+    background: transparent
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    billboard: fixed
+  
+  kill_leaderboard:
+    type: TEXT
+    location:
+      world: world
+      x: -40.46833038330078
+      y: 67.5
+      z: 41.52853012084961
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: 48
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#50C7FF&lᴛᴏᴘ ᴋɪʟʟs'
+    - '&r'
+    - '&#50C7FF#1 &7| &f%ajlb_lb_statistic_player_kills_1_alltime_name%: &#50C7FF%ajlb_lb_statistic_player_kills_1_alltime_value%🗡'
+    - '&#50C7FF#2 &7| &f%ajlb_lb_statistic_player_kills_2_alltime_name%: &#50C7FF%ajlb_lb_statistic_player_kills_2_alltime_value%🗡'
+    - '&#50C7FF#3 &7| &f%ajlb_lb_statistic_player_kills_3_alltime_name%: &#50C7FF%ajlb_lb_statistic_player_kills_3_alltime_value%🗡'
+    - '&#50C7FF#4 &7| &f%ajlb_lb_statistic_player_kills_4_alltime_name%: &#50C7FF%ajlb_lb_statistic_player_kills_4_alltime_value%🗡'
+    - '&#50C7FF#5 &7| &f%ajlb_lb_statistic_player_kills_5_alltime_name%: &#50C7FF%ajlb_lb_statistic_player_kills_5_alltime_value%🗡'
+    - '&#50C7FF#6 &7| &f%ajlb_lb_statistic_player_kills_6_alltime_name%: &#50C7FF%ajlb_lb_statistic_player_kills_6_alltime_value%🗡'
+    - '&#50C7FF#7 &7| &f%ajlb_lb_statistic_player_kills_7_alltime_name%: &#50C7FF%ajlb_lb_statistic_player_kills_7_alltime_value%🗡'
+    - '&#50C7FF#8 &7| &f%ajlb_lb_statistic_player_kills_8_alltime_name%: &#50C7FF%ajlb_lb_statistic_player_kills_8_alltime_value%🗡'
+    - '&#50C7FF#9 &7| &f%ajlb_lb_statistic_player_kills_9_alltime_name%: &#50C7FF%ajlb_lb_statistic_player_kills_9_alltime_value%🗡'
+    - '&#50C7FF#10 &7| &f%ajlb_lb_statistic_player_kills_10_alltime_name%: &#50C7FF%ajlb_lb_statistic_player_kills_10_alltime_value%🗡'
+    - '&r'
+    - '&#50C7FF#%ajlb_position_statistic_player_kills_alltime% &7| &f%player_name%:
+      &#50C7FF%ajlb_value_statistic_player_kills_alltime%🗡'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 5000
+    background: transparent
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    billboard: fixed
+  
+  playtime_leaderboard:
+    type: TEXT
+    location:
+      world: world
+      x: -36.5
+      y: 67.5
+      z: 42.5
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#EF67FF&lᴛᴏᴘ ᴘʟᴀʏᴛɪᴍᴇ'
+    - '&r'
+    - '&#EF67FF#1 &7| &f%ajlb_lb_statistic_hours_played_1_alltime_name%: &#EF67FF%ajlb_lb_statistic_hours_played_1_alltime_value%h'
+    - '&#EF67FF#2 &7| &f%ajlb_lb_statistic_hours_played_2_alltime_name%: &#EF67FF%ajlb_lb_statistic_hours_played_2_alltime_value%h'
+    - '&#EF67FF#3 &7| &f%ajlb_lb_statistic_hours_played_3_alltime_name%: &#EF67FF%ajlb_lb_statistic_hours_played_3_alltime_value%h'
+    - '&#EF67FF#4 &7| &f%ajlb_lb_statistic_hours_played_4_alltime_name%: &#EF67FF%ajlb_lb_statistic_hours_played_4_alltime_value%h'
+    - '&#EF67FF#5 &7| &f%ajlb_lb_statistic_hours_played_5_alltime_name%: &#EF67FF%ajlb_lb_statistic_hours_played_5_alltime_value%h'
+    - '&#EF67FF#6 &7| &f%ajlb_lb_statistic_hours_played_6_alltime_name%: &#EF67FF%ajlb_lb_statistic_hours_played_6_alltime_value%h'
+    - '&#EF67FF#7 &7| &f%ajlb_lb_statistic_hours_played_7_alltime_name%: &#EF67FF%ajlb_lb_statistic_hours_played_7_alltime_value%h'
+    - '&#EF67FF#8 &7| &f%ajlb_lb_statistic_hours_played_8_alltime_name%: &#EF67FF%ajlb_lb_statistic_hours_played_8_alltime_value%h'
+    - '&#EF67FF#9 &7| &f%ajlb_lb_statistic_hours_played_9_alltime_name%: &#EF67FF%ajlb_lb_statistic_hours_played_9_alltime_value%h'
+    - '&#EF67FF#10 &7| &f%ajlb_lb_statistic_hours_played_10_alltime_name%: &#EF67FF%ajlb_lb_statistic_hours_played_10_alltime_value%h'
+    - '&r'
+    - '&#EF67FF#%ajlb_position_statistic_hours_played_alltime% &7| &f%player_name%:
+      &#EF67FF%ajlb_value_statistic_hours_played_alltime%'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 5000
+    background: transparent
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    billboard: fixed
+  pvpline1:
+    type: TEXT
+    location:
+      world: world
+      x: 0.5
+      y: 66.0
+      z: 110.5
+      yaw: -1.7799469
+      pitch: 0.0
+    visibility_distance: 64
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#ff0000&lWARNING'
+    - '&r'
+    - ᴀ ʀᴇᴅ ʟɪɴᴇ ʜᴀꜱ ʙᴇᴇɴ ᴇꜱᴛᴀʙʟɪꜱʜᴇᴅ!
+    - ʙᴇʜɪɴᴅ ᴛʜᴇ ʟɪɴᴇ ᴘᴠᴘ ᴡɪʟʟ ʙᴇ &#ff0000&nᴇɴᴀʙʟᴇᴅ!
+    - '&fʏᴏᴜ ᴄᴀɴ''ᴛ ᴄʀᴏꜱꜱ ᴛʜɪꜱ ʟɪɴᴇ ɪɴ ᴄᴏᴍʙᴀᴛ!'
+    - ᴘʀᴏᴄᴄᴇᴅ ᴀᴛ ʏᴏᴜʀ ᴏᴡɴ ʀɪꜱᴋ!
+    - '&r'
+    - '&#ff0000&nɢᴏᴏᴅ ʟᴜᴄᴋ ᴀɴᴅ ꜱᴛᴀʏ ꜱᴀꜰᴇ!'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  pvpline2:
+    type: TEXT
+    location:
+      world: world
+      x: 0.5
+      y: 66.0
+      z: -39.5
+      yaw: -1.7799469
+      pitch: 0.0
+    visibility_distance: 64
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#ff0000&lWARNING'
+    - '&r'
+    - ᴀ ʀᴇᴅ ʟɪɴᴇ ʜᴀꜱ ʙᴇᴇɴ ᴇꜱᴛᴀʙʟɪꜱʜᴇᴅ!
+    - ʙᴇʜɪɴᴅ ᴛʜᴇ ʟɪɴᴇ ᴘᴠᴘ ᴡɪʟʟ ʙᴇ &#ff0000&nᴇɴᴀʙʟᴇᴅ!
+    - '&fʏᴏᴜ ᴄᴀɴ''ᴛ ᴄʀᴏꜱꜱ ᴛʜɪꜱ ʟɪɴᴇ ɪɴ ᴄᴏᴍʙᴀᴛ!'
+    - ᴘʀᴏᴄᴄᴇᴅ ᴀᴛ ʏᴏᴜʀ ᴏᴡɴ ʀɪꜱᴋ!
+    - '&r'
+    - '&#ff0000&nɢᴏᴏᴅ ʟᴜᴄᴋ ᴀɴᴅ ꜱᴛᴀʏ ꜱᴀꜰᴇ!'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  pvpline3:
+    type: TEXT
+    location:
+      world: world
+      x: -74.5
+      y: 66.0
+      z: 44.5
+      yaw: -1.7799469
+      pitch: 0.0
+    visibility_distance: 64
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#ff0000&lWARNING'
+    - '&r'
+    - ᴀ ʀᴇᴅ ʟɪɴᴇ ʜᴀꜱ ʙᴇᴇɴ ᴇꜱᴛᴀʙʟɪꜱʜᴇᴅ!
+    - ʙᴇʜɪɴᴅ ᴛʜᴇ ʟɪɴᴇ ᴘᴠᴘ ᴡɪʟʟ ʙᴇ &#ff0000&nᴇɴᴀʙʟᴇᴅ!
+    - '&fʏᴏᴜ ᴄᴀɴ''ᴛ ᴄʀᴏꜱꜱ ᴛʜɪꜱ ʟɪɴᴇ ɪɴ ᴄᴏᴍʙᴀᴛ!'
+    - ᴘʀᴏᴄᴄᴇᴅ ᴀᴛ ʏᴏᴜʀ ᴏᴡɴ ʀɪꜱᴋ!
+    - '&r'
+    - '&#ff0000&nɢᴏᴏᴅ ʟᴜᴄᴋ ᴀɴᴅ ꜱᴛᴀʏ ꜱᴀꜰᴇ!'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  pvpline4:
+    type: TEXT
+    location:
+      world: world
+      x: 75.5
+      y: 65.5
+      z: 44.5
+      yaw: -1.7799469
+      pitch: 0.0
+    visibility_distance: 64
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#ff0000&lWARNING'
+    - '&r'
+    - ᴀ ʀᴇᴅ ʟɪɴᴇ ʜᴀꜱ ʙᴇᴇɴ ᴇꜱᴛᴀʙʟɪꜱʜᴇᴅ!
+    - ʙᴇʜɪɴᴅ ᴛʜᴇ ʟɪɴᴇ ᴘᴠᴘ ᴡɪʟʟ ʙᴇ &#ff0000&nᴇɴᴀʙʟᴇᴅ!
+    - '&fʏᴏᴜ ᴄᴀɴ''ᴛ ᴄʀᴏꜱꜱ ᴛʜɪꜱ ʟɪɴᴇ ɪɴ ᴄᴏᴍʙᴀᴛ!'
+    - ᴘʀᴏᴄᴄᴇᴅ ᴀᴛ ʏᴏᴜʀ ᴏᴡɴ ʀɪꜱᴋ!
+    - '&r'
+    - '&#ff0000&nɢᴏᴏᴅ ʟᴜᴄᴋ ᴀɴᴅ ꜱᴛᴀʏ ꜱᴀꜰᴇ!'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  afk:
+    type: TEXT
+    location:
+      world: world
+      x: 0.5096949934959412
+      y: 59.0
+      z: -23.699703216552734
+      yaw: -0.5783386
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#9370db&l⚡ AFKPIT ⚡'
+    - '&r'
+    - ᴇᴀʀɴ ᴄᴏᴏʟ ʀᴇᴡᴀʀᴅꜱ ʙʏ ᴊᴜꜱᴛ ᴅᴏɪɴɢ
+    - ᴀꜰᴋ ᴏɴ ᴛʜᴇ ꜱᴇʀᴠᴇʀ ʜᴇʀᴇ!
+    - '&r'
+    - '&6&lREWARDS:'
+    - '&#6a5acd★ &fᴅɪᴀᴍᴏɴᴅꜱ ʀᴇᴡᴀʀᴅꜱ: &#6a5acd5x &8[100%]'
+    - '&r'
+    - '&#ffff00&l➥ &n/WARP AFK TO TELEPORT'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+    billboard: fixed
+  stats:
+    type: TEXT
+    location:
+      world: world
+      x: 20.5
+      y: 70.12000274658203
+      z: 39.5
+      yaw: 90.32471
+      pitch: -0.63296956
+    visibility_distance: 48
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&4&lSTATS'
+    - '&7ꜱᴇʀᴠᴇʀ ɴᴘᴄ'
+    - '&f'
+    - /stats
+    - '&#CB2D3E↓ᴄʟɪᴄᴋ ᴍᴇ↓'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+    linkedNpc: stats
+  weekly:
+    type: TEXT
+    location:
+      world: world
+      x: -2.5
+      y: 71.5
+      z: 62.5
+      yaw: -3.1293945
+      pitch: 90.0
+    visibility_distance: 48
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#84cefa&lWEEKLY CRATE'
+    - '&r'
+    - '&#8EA4E7☞ Right-Click to use'
+    - '&#8EA4E7☜ Left-Click to preview'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  monthly:
+    type: TEXT
+    location:
+      world: world
+      x: 0.5
+      y: 71.5
+      z: 63.5
+      yaw: -3.1293945
+      pitch: 90.0
+    visibility_distance: 48
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#ffff00&lMONTHLY CRATE'
+    - '&r'
+    - '&#8EA4E7☞ Right-Click to use'
+    - '&#8EA4E7☜ Left-Click to preview'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  daily:
+    type: TEXT
+    location:
+      world: world
+      x: 3.5
+      y: 71.5
+      z: 62.5
+      yaw: -3.1293945
+      pitch: 90.0
+    visibility_distance: 48
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#dcdcdc&lDAILY CRATE'
+    - '&r'
+    - '&#8EA4E7☞ Right-Click to use'
+    - '&#8EA4E7☜ Left-Click to preview'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent

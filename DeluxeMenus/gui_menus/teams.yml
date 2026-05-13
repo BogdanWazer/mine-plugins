@@ -1,0 +1,63 @@
+open_command: teams
+register_command: true
+size: 27
+menu_title: 'ᴛᴇᴀᴍꜱ'
+
+items:
+
+  'filler':
+    material: GRAY_STAINED_GLASS_PANE
+    display_name: "&f"
+    damage: 1
+    slots: [0-26]
+
+  'create':
+    material: BLUE_BANNER
+    damage: 1
+    slot: 10
+    display_name: "&#3183cb&lCREATE TEAM"
+    lore:
+      - "&8ᴄʀᴇᴀᴛɪɴɢ ᴀ ᴛᴇᴀᴍ"
+      - ""
+      - "&#3183CBꜰᴇᴀᴛᴜʀᴇꜱ:"
+      - "&8➥ &fᴀʟʟɪᴀɴᴄᴇꜱ"
+      - "&8➥ &fᴛᴇᴀᴍ ʜᴏᴍᴇ"
+      - "&8➥ &fᴛᴇᴀᴍ ᴇ-ᴄʜᴇꜱᴛ"
+      - "&8➥ &fᴛᴏɢɢʟᴇᴀʙʟᴇ ᴛᴇᴀᴍ ᴘᴠᴘ"
+      - "&8➥ &fᴛᴇᴀᴍ ᴄʜᴀᴛ"
+      - ""
+      - "&#3183CBᴄᴏᴍᴍᴀɴᴅ:"
+      - "&8➥ &f/ᴛᴇᴀᴍ ᴄʀᴇᴀᴛᴇ <ɴᴀᴍᴇ> <ᴛᴀɢ>"
+
+  'leave':
+    material: PINK_BANNER
+    damage: 1
+    slot: 13
+    display_name: "&#fc5dd3&lLEAVE TEAM"
+    lore:
+      - "&8ʟᴇᴀᴠɪɴɢ ᴀ ᴛᴇᴀᴍ"
+      - ""
+      - "&fʜᴀᴠᴇ ᴀɴ ɪꜱꜱᴜᴇ ᴡɪᴛʜ ʏᴏᴜʀ &#fc5dd3ᴛᴇᴀᴍ&f?"
+      - "&fʏᴏᴜ ᴀʀᴇ ᴀʟᴡᴀʏꜱ ꜰʀᴇᴇ ᴛᴏ &#fc5dd3ʟᴇᴀᴠᴇ ɪᴛ&f."
+      - ""
+      - "&#fc5dd3ᴄᴏᴍᴍᴀɴᴅ:"
+      - "&8➥ &f/ᴛᴇᴀᴍ ʟᴇᴀᴠᴇ"
+
+  'disband':
+    material: RED_BANNER
+    damage: 1
+    slot: 16
+    display_name: "&#fc0016&lDISBAND TEAM"
+    lore:
+      - "&8ᴅɪꜱʙᴀɴᴅɪɴɢ ᴀ ᴛᴇᴀᴍ"
+      - ""
+      - "&fʜᴀꜱ ᴛʜᴇ ᴛɪᴍᴇ ꜰɪɴᴀʟʟʏ ᴄᴏᴍᴇ? ɪꜰ ʏᴏᴜ'ʀᴇ"
+      - "&fᴛʜᴇ &#fc3244ᴛᴇᴀᴍ ᴏᴡɴᴇʀ&f. ʏᴏᴜ ᴄᴀɴ &#fc3244ᴅɪꜱʙᴀɴᴅ ᴛʜᴇ ᴛᴇᴀᴍ&f."
+      - ""
+      - "&#fc0016&lᴡᴀʀɴɪɴɢ:"
+      - "&fᴛʜɪꜱ ᴀᴄᴛɪᴏɴ ɪꜱ &#fc3244ɪʀʀᴇᴠᴇʀꜱɪʙʟᴇ&f. ᴍᴀᴋᴇ ꜱᴜʀᴇ"
+      - "&fʏᴏᴜ ᴀʀᴇ ᴀʙꜱᴏʟᴜᴛᴇʟʏ ᴄᴇʀᴛᴀɪɴ ᴛʜᴀᴛ ʏᴏᴜ ᴡᴀɴᴛ"
+      - "&fᴛᴏ &#fc3244ᴅɪꜱʙᴀɴᴅ &fᴛʜᴇ ᴛᴇᴀᴍ ʙᴇꜰᴏʀᴇ ᴅᴏɪɴɢ ꜱᴏ."
+      - ""
+      - "&#fc0016ᴄᴏᴍᴍᴀɴᴅ:"
+      - "&8➥ &f/ᴛᴇᴀᴍ ᴅɪꜱʙᴀɴᴅ"

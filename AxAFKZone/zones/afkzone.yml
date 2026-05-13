@@ -1,0 +1,38 @@
+messages:
+  entered: '&a[ᴀꜰᴋ ᴢᴏɴᴇ] &#FF8855ᴄʜɪʟʟ ᴏᴜᴛ! ʀᴇᴡᴀʀᴅꜱ ᴡɪʟʟ ᴅʀᴏᴘ ɪɴ: &#CC0055%time%&#FF8855!'
+  left: '&a[ᴀꜰᴋ ᴢᴏɴᴇ] &#FF8855ꜱᴇꜱꜱɪᴏɴ ᴇɴᴅᴇᴅ - ʏᴏᴜ ꜱᴛᴀʏᴇᴅ ꜰᴏʀ &#CC0055%time%&#FF8855!'
+  # the %rewards% line will be duplicated for every reward given
+  reward:
+  - '&#FF8855ʏᴏᴜ ᴡᴀɪᴛᴇᴅ &#CC0055%time% &#FF8855ᴀɴᴅ ʀᴇᴡᴀʀᴅᴇᴅ :'
+  - ' &f%reward%'
+
+# set any of the lines to "" if you want to disable one of them
+in-zone:
+  title: '&#CC0055⌚ &#FF8855ʏᴏᴜ ᴀʀᴇ ᴀғᴋ &#CC0055⌚'
+  subtitle: '&#FFBB00ɴᴇxᴛ ʀᴇᴡᴀʀᴅ ɪɴ: &#CC0055%time%'
+  actionbar: ''
+  # remove the section to disable
+
+# the required permission to gain rewards in this zone
+# example: axafkzone.vip
+# set to "" to disable, so everyone will get rewards
+permission: ''
+
+# how often should a reward be rolled? (in seconds)
+reward-time-seconds: 300
+
+# how many rewards should be rolled after the time has passed?
+roll-amount: 1
+
+# chances can go over 100%
+# you can add as many rewards as you would like
+rewards:
+- chance: 100.0
+  display: '&#88FFFF5x Diamond'
+  items:
+  - amount: 5
+    material: diamond
+
+zone:
+  location1: world;8.0;57.0;-24.0;0.0;0.0
+  location2: world;-8.0;63.0;-16.0;0.0;0.0

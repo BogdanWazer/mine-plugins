@@ -1,0 +1,53 @@
+options:
+    clear_interval: 900 # 15 minutes
+    warning_1: 30 # First warning
+    warning_2: 10 # Second warning
+
+on load:
+    set {clearlag.nextClear} to now + {@clear_interval} seconds
+    broadcast "<#FFFF00>&lᴄʟᴇᴀʀ&r &fClearLag has been loaded. Next clear in <#FB0000>{@clear_interval} seconds!"
+
+every {@clear_interval} seconds:
+    wait 870 seconds # (900 - 30)
+    broadcast "<#FFFF00>&lᴄʟᴇᴀʀ&r &fClearing dropped items in <#FB0000>{@warning_1} seconds!"
+
+    wait 20 seconds # (30 - 10)
+    broadcast "<#FFFF00>&lᴄʟᴇᴀʀ&r &fClearing dropped items in <#FB0000>{@warning_2} seconds!"
+
+    wait 5 seconds # (10 - 5)
+    loop 5 times:
+        set {_count} to 6 - loop-value
+        broadcast "<#FFFF00>&lᴄʟᴇᴀʀ&r &fClearing in <#FB0000>%{_count}% seconds!"
+        wait 1 second
+
+    set {_cleared} to amount of dropped items
+    clear dropped items
+    broadcast "<#FFFF00>&lᴄʟᴇᴀʀ&r &fCleared <#FB0000>%{_cleared}% &fitems!"
+    set {clearlag.nextClear} to now + {@clear_interval} seconds
+
+command /clearlag:
+    description: Shows time remaining until the next clear
+    trigger:
+        set {_timeLeft} to difference between {clearlag.nextClear} and now
+        broadcast "<#FFFF00>&lᴄʟᴇᴀʀ&r &fNext Clearlag is scheduled for <#FB0000>%{_timeLeft}% seconds."
+
+command /clearlagnow:
+    description: Immediately clear dropped items
+    permission: clearlag.admin
+    permission message: "<#FFFF00>&lᴄʟᴇᴀʀ&r <#FF0000>You do not have permission to use this command!"
+    trigger:
+        broadcast "<#FFFF00>&lᴄʟᴇᴀʀ&r &fAn admin has triggered an <#FB0000>immediate clear!"
+        set {_cleared} to amount of dropped items
+        clear dropped items
+        broadcast "<#FFFF00>&lᴄʟᴇᴀʀ&r &fCleared <#FB0000>%{_cleared}% &fitems!"
+
+command /clearlaghelp:
+    description: View all helpful commands
+    trigger:
+        send "&7&m----------&r&7<&f 🔥 <#FB0000>Clearlag Commands &f🔥 &7>&m----------"
+        send "<#FB0000> "
+        send "<#FB0000>/Clearlag&f - Shows time remaining until the next clear."
+        send "<#FB0000>/Clearlagnow&f - Immediately clear dropped items."
+        send "<#FB0000>/Clearlagreload&f - Reload the ClearLag Skript." 
+        send "<#FB0000> "
+

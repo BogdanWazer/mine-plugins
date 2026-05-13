@@ -1,0 +1,142 @@
+blacklistedPlayers: []
+recommendation:
+  enabled: true
+  title: '&6&lRecommended For You'
+  rows: 4
+  cacheDurationMinutes: 5
+  maxItems: 36
+# General Settings 🌟
+flatFee: 0.0 # Flat fee for listing an item (in currency) 💸
+percentFee: 0.0 # Percentage fee for listing (e.g., 5.0 = 5%) 💵
+maxFee: 1000.0 # Maximum fee cap for listing 💳
+minPrice: 1.0 # Minimum price for an auction listing 🌱
+maxPrice: 1000000.0 # Maximum price for an auction listing 🏆
+taxPercent: 5.0 # Tax percentage on sold items (e.g., 5.0 = 5%) 📊
+taxCap: 100.0 # Maximum tax cap for sold items 💰
+cooldown: 30 # Cooldown time in seconds between listings (set to 30 for testing) ⏰
+backCommand: '' # Command to return to previous menu (e.g., "menu" to open a main menu; empty for default behavior) 🔙
+sortBy: chrono # Default sort method: 'price', 'price_asc', 'last_listed', 'recently_listed', or 'chrono' 📅
+itemNameRegex: .* # Regex for valid item names (.* allows all names) 🔍
+restrictCustomModelData: false # Restrict items with CustomModelData (false to allow all) 🎨
+prefix: '&7[&6AzAuctionHouse&7] ' # Prefix for chat messages 📢
+
+# Storage Settings 💾
+storage:
+  type: JSON # Storage type: 'JSON', 'MySQL', 'SQLite', or 'MongoDB' 
+  sql:
+    host: localhost # MySQL/MongoDB host 
+    port: 3306 # MySQL/MongoDB port 
+    database: auction_house # Database name 
+    username: root # Database username 
+    password: password # Database password 
+    table-prefix: ah_ # Table prefix for SQL databases 
+  redis:
+    enabled: false # Enable Redis synchronization for multi-server setups 
+    host: localhost # Redis host 
+    port: 6379 # Redis port 
+    password: '' # Redis password (leave empty if none) 
+    channel: auction_house # Redis channel for syncing 
+
+# Economy Settings 💰
+economy:
+  type: Vault # Economy type: 'Vault', 'PlayerPoints', 'TokenManager', 'MySQLToken', 'Level', 'Item', 'Custom', 'CoinsEngine' 
+  format: '#,##0.00' # Format for displaying currency 
+  symbol: $ # Currency symbol 
+  item:
+    material: DIAMOND # Material for item-based economy 
+    name: Premium Diamond # Custom name for item-based economy 
+    lore:
+    - Special currency
+
+# Permissions Settings 🔒
+permissions:
+  listing:
+    default: 5 # Default maximum number of listings for players
+    groups:
+      vip: 10 # VIP players can have 10 listings
+      mvp: 20 # MVP players can have 20 listings
+  duration:
+    default: 24 # Default auction duration in hours
+    groups:
+      vip: 48 # VIP players can list for 48 hours
+      mvp: 72 # MVP players can list for 72 hours
+
+# GUI Settings 🖼️
+gui:
+  title: '&6Auction House' # Title for the main GUI
+  rows: 6 # Number of rows in the GUI (1-6)
+  item-lore-format: # Format for item lore in the GUI
+    - '&7Seller: &f%seller%'
+    - '&7Price: &a%price%'
+    - '&7Expires in: &f%time_left%'
+    - ''
+    - '&eClick to purchase!'
+
+# Custom Items Support 🎭
+custom-items:
+  itemsadder: true # Support for ItemsAdder custom items
+  oraxen: true # Support for Oraxen custom items
+  mmoitems: true # Support for MMOItems custom items
+
+# Anti-Dupe System 🛡️
+anti-dupe:
+  enabled: true # Enable anti-dupe protection
+  check-nbt: true # Check NBT data for suspicious items
+  blacklist-duplicated: true # Automatically blacklist duplicated items
+
+# Blacklisted Materials 🚫
+blacklistedMaterials: # List of materials that cannot be listed in the auction house
+  - BEDROCK
+  - COMMAND_BLOCK
+  - STRUCTURE_BLOCK
+  - BARRIER
+  - BEDROCK
+
+# Notification Settings 🔔
+notifications:
+  useActionBar: true # Use action bar for minor notifications
+  useChatMessages: true # Send chat messages for all notifications
+  useTitle: true # Show title screen for major notifications
+  useSound: true # Play sounds with notifications
+  storePendingNotifications: true # Store notifications for offline players
+  sounds:
+    AUCTION_CREATED: # Sound for auction creation
+      sound: ENTITY_EXPERIENCE_ORB_PICKUP
+      volume: 1.0
+      pitch: 1.0
+    AUCTION_EXPIRED: # Sound for auction expiration
+      sound: BLOCK_NOTE_BLOCK_BASS
+      volume: 1.0
+      pitch: 0.5
+    AUCTION_SOLD: # Sound for auction sale
+      sound: ENTITY_PLAYER_LEVELUP
+      volume: 1.0
+      pitch: 1.0
+    AUCTION_PURCHASED: # Sound for auction purchase
+      sound: ENTITY_VILLAGER_YES
+      volume: 1.0
+      pitch: 1.0
+    INFO: # Sound for info notifications
+      sound: UI_BUTTON_CLICK
+      volume: 0.8
+      pitch: 1.2
+    WARNING: # Sound for warning notifications
+      sound: ENTITY_VILLAGER_NO
+      volume: 1.0
+      pitch: 0.8
+    ERROR: # Sound for error notifications
+      sound: BLOCK_NOTE_BLOCK_BASS
+      volume: 1.0
+      pitch: 0.5
+
+# Logging Settings 📋
+logging:
+  auctionCreation: true # Log auction creations in console
+  auctionPurchase: true # Log auction purchases in console
+  auctionExpiration: true # Log auction expirations in console
+  adminActions: true # Log admin actions in console
+
+# World Settings 🌍
+worlds:
+  default: # Default world settings 🌐
+    allowed: []

@@ -1,0 +1,66 @@
+open_command: tutorial
+register_command: true
+size: 27
+menu_title: 'ᴛᴜᴛᴏʀɪᴀʟ'
+
+items:
+
+  'filler':
+    material: GRAY_STAINED_GLASS_PANE
+    display_name: "&f"
+    damage: 1
+    slots: [0-26]
+
+  'getting-started':
+    material: BOOK
+    slot: 10
+    display_name: "&a&lGETTING STARTED"
+    lore:
+      - ""
+      - "&fꜱᴛᴀʀᴛ ʏᴏᴜʀ ꜱᴜʀᴠɪᴠᴀʟ ᴊᴏᴜʀɴᴇʏ ʙʏ"
+      - "&fᴛʏᴘɪɴɢ &6/ʀᴛᴘ &fᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ ᴛᴏ ᴀ"
+      - "&fʀᴀɴᴅᴏᴍ ʟᴏᴄᴀᴛɪᴏɴ."
+      - ""
+      - "&fɢᴀᴛʜᴇʀ ʀᴇꜱᴏᴜʀᴄᴇꜱ, ʙᴜɪʟᴅ ᴀ ʙᴀꜱᴇ,"
+      - "&fᴀɴᴅ ᴇxᴘʟᴏʀᴇ ᴛʜᴇ ᴡᴏʀʟᴅ!"
+      - ""
+      - "&eꜱᴇᴛ ʏᴏᴜʀ ʜᴏᴍᴇ ᴡɪᴛʜ /ꜱᴇᴛʜᴏᴍᴇ"
+      - "&fᴛᴇʟᴇᴘᴏʀᴛ ʙᴀᴄᴋ ᴜꜱɪɴɢ /ʜᴏᴍᴇ"
+
+  'pvp':
+    material: DIAMOND_SWORD
+    slot: 12
+    display_name: "&c&lPVP & SURVIVAL"
+    lore:
+      - ""
+      - "&fᴘᴠᴘ ɪꜱ ᴇɴᴀʙʟᴇᴅ, ꜱᴏ ʙᴇ ᴄᴀᴜᴛɪᴏᴜꜱ!"
+      - "&fᴘʀᴏᴛᴇᴄᴛ ʏᴏᴜʀ ʙᴀꜱᴇ ʙʏ ᴋᴇᴇᴘɪɴɢ ɪᴛ ʜɪᴅᴅᴇɴ."
+      - ""
+      - "&fᴡᴏʀᴋ ᴛᴏɢᴇᴛʜᴇʀ ᴏʀ ꜰɪɢʜᴛ ꜰᴏʀ ᴅᴏᴍɪɴᴀɴᴄᴇ!"
+      - "&fʏᴏᴜʀ ꜱᴜʀᴠɪᴠᴀʟ ᴅᴇᴘᴇɴᴅꜱ ᴏɴ ꜱᴛʀᴀᴛᴇɢʏ."
+      - ""
+      - "&eᴜꜱᴇ /ᴛᴘᴀ ᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ ᴛᴏ ꜰʀɪᴇɴᴅꜱ."
+
+  'economy':
+    material: EMERALD
+    slot: 14
+    display_name: "&6&lSERVER ECONOMY"
+    lore:
+      - ""
+      - "&fᴇᴀʀɴ ᴍᴏɴᴇʏ ʙʏ ꜱᴇʟʟɪɴɢ ʀᴇꜱᴏᴜʀᴄᴇꜱ"
+      - "&fᴛᴏ ᴛʜᴇ ꜱᴇʀᴠᴇʀ ꜱʜᴏᴘ ᴜꜱɪɴɢ &d/ꜱʜᴏᴘ"
+      - ""
+      - "&fᴜꜱᴇ ʏᴏᴜʀ ᴍᴏɴᴇʏ ᴛᴏ ʙᴜʏ ᴜꜱᴇꜰᴜʟ ɪᴛᴇᴍꜱ"
+      - "&fꜰʀᴏᴍ ᴛʜᴇ ꜱʜᴏᴘ ᴡɪᴛʜ &6/ꜱʜᴏᴘ"
+
+  'auction':
+    material: IRON_AXE
+    slot: 16
+    display_name: "&d&lAUCTION HOUSE"
+    lore:
+      - ""
+      - "&fᴛʀᴀᴅᴇ ᴡɪᴛʜ ᴏᴛʜᴇʀ ᴘʟᴀʏᴇʀꜱ ᴛʜʀᴏᴜɢʜ"
+      - "&fᴛʜᴇ ᴀᴜᴄᴛɪᴏɴ ʜᴏᴜꜱᴇ!"
+      - ""
+      - "&fʟɪꜱᴛ ʏᴏᴜʀ ɪᴛᴇᴍꜱ ꜰᴏʀ ꜱᴀʟᴇ ᴀɴᴅ ʙɪᴅ"
+      - "&fᴏɴ ᴏᴛʜᴇʀꜱ ᴜꜱɪɴɢ &e/ᴀʜ"

@@ -1,0 +1,51 @@
+open_command: rtp
+register_command: true
+size: 27
+menu_title: 'ʀᴛᴘ'
+
+items:
+
+  'filler':
+    material: GRAY_STAINED_GLASS_PANE
+    display_name: "&f"
+    damage: 1
+    slots: [0-26]
+
+  'overworld':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTZiYjlmYjk3YmE4N2NiNzI3Y2QwZmY0NzdmNzY5MzcwYmVhMTljY2JmYWZiNTgxNjI5Y2Q1NjM5ZjJmZWMyYiJ9fX0=
+    damage: 1
+    slot: 11
+    display_name: "&#1fff5a&lTHE OVERWORLD"
+    lore:
+      - "&8ᴛᴇʟᴇᴘᴏʀᴛ ʟᴏᴄᴀᴛɪᴏɴ"
+      - ""
+      - "&7ᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ʀᴀɴᴅᴏᴍʟʏ ᴛᴇʟᴇᴘᴏʀᴛ"
+      - "&7ᴛᴏ ꜱᴏᴍᴇᴡʜᴇʀᴇ ɪɴ ᴛʜᴇ ᴏᴠᴇʀᴡᴏʀʟᴅ"
+      - ""
+      - "&#FF4F4Fᴡᴀʀɴɪɴɢ: &fᴘᴠᴘ ɪꜱ ᴇɴᴀʙʟᴇᴅ!"
+      - ""
+      - "&#72FF97&l➥ CLICK TO TELEPORT"
+    left_click_commands:
+      - '[console] betterrtp player %player_name% world world'
+      - '[close]'
+
+  'nether':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWRkMzBlMmZjNWNiMDQ0NjFiYWJjMzk0MjMzODAxODdkMzUyNjUwOWNkNmQ0YzM1YzA0ZjYxNmYzMWIxYjkxZiJ9fX0=
+    damage: 1
+    slot: 15
+    display_name: "&#e32200&lTHE NETHER"
+    lore:
+      - "&8ᴛᴇʟᴇᴘᴏʀᴛ ʟᴏᴄᴀᴛɪᴏɴ"
+      - ""
+      - "&7ᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ʀᴀɴᴅᴏᴍʟʏ ᴛᴇʟᴇᴘᴏʀᴛ"
+      - "&7ᴛᴏ ꜱᴏᴍᴇᴡʜᴇʀᴇ ɪɴ ᴛʜᴇ ɴᴇᴛʜᴇʀ"
+      - ""
+      - "&#FF4F4Fᴡᴀʀɴɪɴɢ: &fᴘᴠᴘ ɪꜱ ᴇɴᴀʙʟᴇᴅ!"
+      - ""
+      - "&#FF8B76&l➥ CLICK TO TELEPORT"
+    left_click_commands:
+      - '[player] betterrtp world world_nether'
+      - '[close]'
+
+     
+ 

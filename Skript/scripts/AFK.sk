@@ -1,0 +1,9 @@
+command /arena:
+    trigger:
+        make player execute command "/warp arena"
+command /afkpit:
+    trigger:
+        make player execute command "/warp afkpit"
+
+
+

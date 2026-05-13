@@ -1,0 +1,85 @@
+menu_title: 'ꜱᴇᴛᴛɪɴɢꜱ'
+register_command: true
+open_command:
+  - playersettings
+  - settings
+
+size: 27
+
+items:
+  'filler':
+    material: GRAY_STAINED_GLASS_PANE
+    display_name: "&f"
+    damage: 1
+    slots: [0-26]
+
+  CHATTOGGLE:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTI3MjRkZjI5NjY2ZGEwMjc0NzM1Y2M5YzI5Y2FkMWZkZDk2ZTVhYWE5YTBiYzAyNDZmOWEyYjQ1Mjg1MjEyYyJ9fX0=
+    slot: 12
+    display_name: '&a&LMSG TOGGLE'
+    lore:
+      - '&8ꜱᴇᴛᴛɪɴɢꜱ'
+      - ''
+      - '&a&L| &fᴛᴏɢɢʟᴇ ʙᴇɪɴɢ ᴀʙʟᴇ ᴛᴏ ꜱᴇᴇ /ᴍꜱɢ ɴᴏᴛɪꜰɪᴄᴀᴛɪᴏɴꜱ'
+      - ''
+      - '&a&l➥ CLICK TO TOGGLE'
+    left_click_commands:
+      - '[player] msgtoggle'
+      - '[close]'
+
+  tpatoggle:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWU4ODIxNDY5NGQwOTk0MWUyNzg1NWJmM2EyYTZkOGY3ODA1MGUzMGViOWYwYmNiMzFhYjlhYzhmNzU2YjIzNCJ9fX0=
+    slot: 14
+    display_name: '&c&LTP TOGGLE'
+    lore:
+      - '&8ꜱᴇᴛᴛɪɴɢꜱ'
+      - ''
+      - '&c&L| &fᴛᴏɢɢʟᴇ ʙᴇɪɴɢ ᴀʙʟᴇ ᴛᴏ ɢᴇᴛ ᴛᴘᴀ ʀᴇǫᴜᴇꜱᴛ'
+      - ''
+      - '&c&L➥ CLICK TO TOGGLE'
+    left_click_commands:
+      - '[player] tptoggle'
+      - '[close]'
+
+  paytoggle:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzIxOGRlMmVkZjE1YmQyNGU3NTk5N2VhMzNlM2I5NDZiZGJlNjIxY2JkMDRmZmQ2OGUxY2FiY2Y3ZWJlY2VhIn19fQ==
+    slot: 15
+    display_name: '&e&lPAY TOGGLE'
+    lore:
+      - '&8ꜱᴇᴛᴛɪɴɢꜱ'
+      - ''
+      - '&e&L| &fᴛᴏɢɢʟᴇ ʙᴇɪɴɢ ᴀʙʟᴇ ᴛᴏ ʀᴇᴄᴇɪᴠᴇ ᴍᴏɴᴇʏ'
+      - ''
+      - '&e&L➥ CLICK TO TOGGLE'
+    left_click_commands:
+      - '[player] paytoggle'
+      - '[close]'
+
+  scoreboard:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTM4ZTMxYmU0N2NmMTdkNGNhM2QyNmJlZDYxMmJhYzZlMzBhZDE1ODYyOGYwNzRmMzFjZjBlZmI1M2IyNWY3MSJ9fX0=
+    slot: 11
+    display_name: '&b&lSCOREBOARD TOGGLE'
+    lore:
+      - '&8ꜱᴇᴛᴛɪɴɢꜱ'
+      - ''
+      - '&b&L| &fᴛᴏɢɢʟᴇ ʙᴇɪɴɢ ᴀʙʟᴇ ᴛᴏ ꜱᴇᴇ ᴛʜᴇ ꜱᴄᴏʀᴇʙᴏᴀʀᴅ'
+      - ''
+      - '&b&L➥ CLICK TO TOGGLE'
+    left_click_commands:
+      - '[player] tab scoreboard'
+      - '[close]'
+      
+  fastcrystal:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmMwMWIxMjg3ODNjNDU5MGZjNWUyODI5ZjhjZTFmOWY5ZDI0YWEwMjU2MWY5MmZmZGI3NDRhMDc3NWZiMDRkZSJ9fX0=
+    slot: 13
+    display_name: '&#7F00FF&lFASTCRYSTAL TOGGLE'
+    lore:
+      - '&8ꜱᴇᴛᴛɪɴɢꜱ'
+      - ''
+      - '&#7F00FF&L| &fᴛᴏɢɢʟᴇ ʙᴇɪɴɢ ᴀʙʟᴇ ᴛᴏ ᴛᴏ ᴜꜱᴇ ꜰᴀꜱᴛ ᴄʀʏꜱᴛᴀʟꜱ'
+      - ''
+      - '&#7F00FF&L➥ CLICK TO TOGGLE'
+    left_click_commands:
+      - '[player] fastercrystals'
+      - '[close]'
+      

@@ -1,0 +1,12 @@
+command /discord:
+  aliases: /dc
+  trigger:
+    send " " to player
+    send "<##9370DB>&l☄ DISCORD SERVER ☄" to player
+    send " " to player
+    send "&fᴊᴏɪɴ ᴏᴜʀ ᴅɪꜱᴄᴏʀᴅ ꜱᴇʀᴠᴇʀ" to player
+    send "ᴛᴏ ʙᴇ ᴀʟᴡᴀʏꜱ ᴜᴘᴅᴀᴛᴇᴅ!!" to player
+    send " " to player
+    send "&6ᴅɪꜱᴄᴏʀᴅ ʟɪɴᴋ: " to player
+    send "<##9370DB>&l☁ &fDISCORD &7➥ <##9370DB><link:https://dsc.gg/arisworks>&nᴅꜱᴄ.ɢɢ/ᴀʀɪꜱᴡᴏʀᴋꜱ" to player
+    send " " to player

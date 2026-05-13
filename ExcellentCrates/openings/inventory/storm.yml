@@ -1,0 +1,132 @@
+Settings:
+  Menu_Type: generic_9x6
+  Title: <black>Opening %crate_name%...</black>
+  Mode: NORMAL
+  WinSlots: '49'
+  # Sets max. amount of the opening ticks while players can skip the opening animation.
+  # Set to -1 to disable (no skip).
+  Max_Ticks_To_Skip: 40
+  # Sets how soon (in ticks) animation GUI will be closed when completed.
+  # [1 second = 20 ticks]
+  # [Default is 20 ticks]
+  Completion_Pause_Ticks: 40
+  RunOnLaunch:
+    REWARD:
+      real:
+        SpinnerId: default
+        Mode: INDEPENDENT
+        Slots: '49'
+        Sound: block.amethyst_block.resonate
+        Spins:
+        - '1:1'
+        SpinDelay: 83
+    ANIMATION:
+      cloud_1_down:
+        SpinnerId: cloud
+        Mode: SEQUENTAL
+        Slots: 9,10,11,12,13
+        Spins:
+        - '5:5'
+        SpinDelay: 9
+      cloud_1_up:
+        SpinnerId: cloud
+        Mode: SEQUENTAL
+        Slots: 1,2,3
+        Spins:
+        - '3:5'
+        SpinDelay: 18
+      cloud_2_up:
+        SpinnerId: cloud
+        Mode: SEQUENTAL
+        Slots: 8,7,6,5
+        Spins:
+        - '4:5'
+        SpinDelay: 9
+      clouds_2_down:
+        SpinnerId: cloud
+        Mode: SEQUENTAL
+        Slots: 17,16,15
+        Spins:
+        - '3:5'
+        SpinDelay: 15
+      cloud_2_down_clear_corner:
+        SpinnerId: clear
+        Mode: SEQUENTAL
+        Slots: '17'
+        Spins:
+        - '1:1'
+        SpinDelay: 30
+      rain_sound:
+        SpinnerId: clear
+        Mode: INDEPENDENT
+        Slots: '-1'
+        Sound: weather.rain.above
+        Spins:
+        - '1:5'
+        SpinDelay: 30
+      thunder_1:
+        SpinnerId: thunder
+        Mode: SEQUENTAL
+        Slots: 19,29,38,48
+        Spins:
+        - '4:4'
+        SpinDelay: 52
+      thunder_1_sound:
+        SpinnerId: clear
+        Mode: INDEPENDENT
+        Slots: '-1'
+        Sound: entity.lightning_bolt.impact
+        Spins:
+        - '1:1'
+        SpinDelay: 66
+      thunder_1_clear:
+        SpinnerId: clear
+        Mode: INDEPENDENT
+        Slots: 19,29,38,48
+        Spins:
+        - '1:1'
+        SpinDelay: 71
+      thunder_2:
+        SpinnerId: thunder
+        Mode: SEQUENTAL
+        Slots: 24,33,41,50
+        Spins:
+        - '4:4'
+        SpinDelay: 68
+      thunder_2_sound:
+        SpinnerId: clear
+        Mode: INDEPENDENT
+        Slots: '-1'
+        Sound: entity.lightning_bolt.impact
+        Spins:
+        - '1:1'
+        SpinDelay: 82
+      thunder_2_clear:
+        SpinnerId: clear
+        Mode: INDEPENDENT
+        Slots: 24,33,41,50
+        Spins:
+        - '1:1'
+        SpinDelay: 87
+Spinners:
+  REWARD:
+    default:
+      Rarities:
+      - '*'
+  ANIMATION:
+    cloud:
+      Items:
+        cloud:
+          Chance: 100.0
+          Material: white_stained_glass_pane
+    clear:
+      Items:
+        clear:
+          Chance: 100.0
+          Material: air
+          Amount: 0
+    thunder:
+      Items:
+        thunder:
+          Chance: 100.0
+          Material: yellow_stained_glass_pane

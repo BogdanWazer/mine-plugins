@@ -1,0 +1,335 @@
+npcs:
+  b52fdf66-ec8c-4d3d-9d95-c4c555027973:
+    name: tutorial
+    creator: b809730c-939e-4ec8-a675-b1d5c60cedca
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: world
+      x: 5.5
+      y: 68.0
+      z: 39.5
+      yaw: 45.013
+      pitch: 0.74999464
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: 2147483647
+    skin:
+      identifier: OliverKi
+      variant: AUTO
+      mirrorSkin: false
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: tutorial
+  25bf0ef6-cefb-4706-945d-df5651de80a5:
+    name: discord
+    creator: b809730c-939e-4ec8-a675-b1d5c60cedca
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: world
+      x: -19.5
+      y: 68.0
+      z: 49.5
+      yaw: -90.15967
+      pitch: -0.35736054
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: 2147483647
+    skin:
+      identifier: slyway
+      variant: AUTO
+      mirrorSkin: false
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: discord
+  0c86cec3-2a24-464d-840a-3653b7477a13:
+    name: shop
+    creator: b809730c-939e-4ec8-a675-b1d5c60cedca
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: world
+      x: -4.5
+      y: 68.0
+      z: 24.5
+      yaw: 0.30395508
+      pitch: -0.15002488
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: 2147483647
+    skin:
+      identifier: hxhz
+      variant: AUTO
+      mirrorSkin: false
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: shop
+  e96d402f-c9bc-4175-a546-ed42da2fdc3d:
+    name: ah
+    creator: b809730c-939e-4ec8-a675-b1d5c60cedca
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: world
+      x: 5.5
+      y: 68.0
+      z: 24.5
+      yaw: -9.765625E-4
+      pitch: -0.4500361
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: 2147483647
+    skin:
+      identifier: transmasculine
+      variant: AUTO
+      mirrorSkin: false
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: ah
+  7b636c2a-f46c-4975-974d-6761a9a60bed:
+    name: warps
+    creator: b809730c-939e-4ec8-a675-b1d5c60cedca
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: world
+      x: -15.5
+      y: 68.0
+      z: 28.5
+      yaw: -45.57666
+      pitch: 0.41708136
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: 2147483647
+    skin:
+      identifier: mawd
+      variant: AUTO
+      mirrorSkin: false
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: warps
+  3b543d57-e7d5-4a9d-b8e1-0f9219e8183b:
+    name: stats
+    creator: b809730c-939e-4ec8-a675-b1d5c60cedca
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: world
+      x: 20.5
+      y: 68.0
+      z: 39.5
+      yaw: 90.32471
+      pitch: -0.63296956
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: 2147483647
+    skin:
+      identifier: nite203
+      variant: AUTO
+      mirrorSkin: false
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: stats
+  8364d1b1-da67-40d6-b46f-ba02608f72ea:
+    name: teams
+    creator: b809730c-939e-4ec8-a675-b1d5c60cedca
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: world
+      x: 16.5
+      y: 68.0
+      z: 28.5
+      yaw: 45.17505
+      pitch: -0.93292755
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: 2147483647
+    skin:
+      identifier: hannahrocker
+      variant: AUTO
+      mirrorSkin: false
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: teams
+  8e94e102-cccf-4af1-92c5-91e713fe8a7c:
+    name: rtp
+    creator: b809730c-939e-4ec8-a675-b1d5c60cedca
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: world
+      x: -4.5
+      y: 68.0
+      z: 39.5
+      yaw: -44.401367
+      pitch: -2.4573398
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: 2147483647
+    skin:
+      identifier: bestgenius
+      variant: AUTO
+      mirrorSkin: false
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: rtp
+  b243676a-9315-4f3f-85ec-17a38fdb956b:
+    name: settings
+    creator: 72c68ff5-641b-3dd5-b3f7-4871c2ad0f56
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: world
+      x: 20.5
+      y: 68.0
+      z: 49.5
+      yaw: 90.522156
+      pitch: -0.6996531
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: 2147483647
+    skin:
+      identifier: foxythekiller123
+      variant: AUTO
+      mirrorSkin: false
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: settings
+  5e59d852-e3b7-42eb-a7e2-a858b32aa312:
+    name: warden
+    creator: 72c68ff5-641b-3dd5-b3f7-4871c2ad0f56
+    displayName: <empty>
+    type: WARDEN
+    location:
+      world: world
+      x: -10.156641252296616
+      y: 59.0
+      z: -19.62693676435696
+      yaw: -88.932205
+      pitch: -0.15000248
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    skin:
+      mirrorSkin: false
+  fa5ca9ef-f5e2-41a8-b3fb-82dbc7c03c1a:
+    name: bounty
+    creator: b809730c-939e-4ec8-a675-b1d5c60cedca
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: world
+      x: -19.5
+      y: 68.0
+      z: 39.5
+      yaw: -89.764404
+      pitch: -0.8903412
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: 2147483647
+    skin:
+      identifier: w4kasa
+      variant: AUTO
+      mirrorSkin: false
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: bounties

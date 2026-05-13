@@ -1,0 +1,200 @@
+# AzAuctionHouse GUI Configuration
+# This file controls the appearance and behavior of GUI interfaces
+
+# Admin GUI Configuration
+admin:
+  title: "&8&lAuction House Admin Panel"
+  permission: "azauction.admin"
+  rows: 6
+  
+  # Admin GUI items configuration
+  items:
+    # Statistics button
+    stats:
+      slot: 4
+      material: "EMERALD"
+      custom_model_data: 0
+      name: "&a&lAuction Statistics"
+      lore:
+        - "&7View detailed statistics about"
+        - "&7the auction house activity:"
+        - ""
+        - "&7• Total active auctions: &f%total_auctions%"
+        - "&7• Total transactions: &f%total_transactions%"
+        - "&7• Money in circulation: &f%total_money%"
+        - ""
+        - "&eClick to refresh"
+    
+    # Configuration editor button
+    config_editor:
+      slot: 19
+      material: "WRITABLE_BOOK"
+      custom_model_data: 0
+      name: "&e&lEdit Configuration"
+      lore:
+        - "&7Open the configuration editor"
+        - "&7to modify plugin settings."
+        - ""
+        - "&7• Change limits and prices"
+        - "&7• Adjust tax rates"
+        - "&7• Configure notifications"
+        - ""
+        - "&eClick to open editor"
+    
+    # Blacklist manager button
+    blacklist_editor:
+      slot: 21
+      material: "BARRIER"
+      custom_model_data: 0
+      name: "&c&lBlacklist Manager"
+      lore:
+        - "&7Manage blacklisted items"
+        - "&7and item restrictions."
+        - ""
+        - "&7• Add/remove materials"
+        - "&7• Configure name patterns"
+        - "&7• Set enchantment limits"
+        - ""
+        - "&eClick to manage blacklist"
+    
+    # Auction manager button
+    auction_manager:
+      slot: 23
+      material: "CHEST"
+      custom_model_data: 0
+      name: "&6&lAuction Manager"
+      lore:
+        - "&7Manage active auctions"
+        - "&7and pending transactions."
+        - ""
+        - "&7• Remove problematic auctions"
+        - "&7• Force expire listings"
+        - "&7• Restore player items"
+        - ""
+        - "&eClick to manage auctions"
+    
+    # Storage manager button
+    storage_manager:
+      slot: 25
+      material: "HOPPER"
+      custom_model_data: 0
+      name: "&b&lStorage Manager"
+      lore:
+        - "&7Manage storage settings"
+        - "&7and data operations."
+        - ""
+        - "&7• Change storage type"
+        - "&7• Repair database issues"
+        - "&7• Backup/restore data"
+        - ""
+        - "&eClick to manage storage"
+    
+    # Exit button
+    exit:
+      slot: 49
+      material: "RED_DYE"
+      custom_model_data: 0
+      name: "&c&lExit Admin Panel"
+      lore:
+        - "&7Return to the main"
+        - "&7auction house interface."
+        - ""
+        - "&eClick to exit"
+
+# Main GUI Configuration
+main:
+  title: "&8&lAuction House"
+  rows: 6
+  
+  # Main GUI items configuration
+  items:
+    # Previous page button
+    previous_page:
+      slot: 45
+      material: "RED_DYE"
+      custom_model_data: 0
+      name: "&c&lPrevious Page"
+      lore:
+        - "&7Go to the previous page"
+        - "&7of auction listings."
+        - ""
+        - "&ePage &f%current_page%&e/&f%total_pages%"
+    
+    # Next page button
+    next_page:
+      slot: 53
+      material: "LIME_DYE"
+      custom_model_data: 0
+      name: "&a&lNext Page"
+      lore:
+        - "&7Go to the next page"
+        - "&7of auction listings."
+        - ""
+        - "&ePage &f%current_page%&e/&f%total_pages%"
+
+# Item display configuration
+item_display:
+  # Prefix added before item's own lore
+  lore_prefix:
+    - ""
+    - "&7&m------------------------"
+  
+  # Suffix added after item's own lore for active auctions
+  lore_suffix:
+    - "&7&m------------------------"
+    - "&eSeller: &f%seller_name%"
+    - "&ePrice: &f%price%"
+    - "&eExpires: &f%expiry_time%"
+    - ""
+    - "&eClick to purchase"
+  
+  # Suffix for expired auctions
+  lore_expired:
+    - "&7&m------------------------"
+    - "&eSeller: &f%seller_name%"
+    - "&c&lEXPIRED"
+    - ""
+    - "&eClick to collect"
+
+# Recommendation GUI Configuration
+recommendation:
+  title: "&6&lRecommended For You"
+  rows: 4
+  
+  # Recommendation GUI items configuration
+  items:
+    # Refresh button
+    refresh:
+      slot: 31
+      material: "COMPASS"
+      custom_model_data: 0
+      name: "&a&lRefresh Recommendations"
+      lore:
+        - "&7Get fresh recommendations"
+        - "&7based on your shopping history."
+        - ""
+        - "&eClick to refresh"
+    
+    # Back button
+    back:
+      slot: 35
+      material: "ARROW"
+      custom_model_data: 0
+      name: "&c&lBack to Auction House"
+      lore:
+        - "&7Return to the main"
+        - "&7auction house interface."
+        - ""
+        - "&eClick to go back"
+  
+  # Recommendation display configuration
+  recommendation_display:
+    lore_addition:
+      - ""
+      - "&8&m------------------------"
+      - "&e✦ %reason%"
+      - ""
+      - "&7Recommended based on your"
+      - "&7previous purchases."
+      - ""
+      - "&eClick to view details"

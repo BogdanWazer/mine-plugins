@@ -1,0 +1,67 @@
+open_command: stats
+register_command: true
+size: 27
+menu_title: 'ᴘʟᴀʏᴇʀ ꜱᴛᴀᴛꜱ'
+
+items:
+
+  'filler':
+    material: GRAY_STAINED_GLASS_PANE
+    display_name: "&f"
+    damage: 1
+    slots: [0-26]
+
+  'game-stats':
+    material: GRASS_BLOCK
+    slot: 10
+    display_name: "&a&lGAMPEPLAY STATS:"
+    lore:
+      - "&8ᴘʟᴀʏᴇʀ ꜱᴛᴀᴛꜱ"
+      - ""
+      - "&8&l| &aɪᴛᴇᴍꜱ ᴄʀᴀꜰᴛᴇᴅ: &f%statistic_craft_item%"
+      - "&8&l| &aʙʟᴏᴄᴋꜱ ᴍɪɴᴇᴅ: &f%statistic_mine_block%"
+      - "&8&l| &aᴍᴏʙ ᴋɪʟʟꜱ: &f%statistic_mob_kills%"
+      - "&8&l| &aᴛɪᴍᴇ ꜱɪɴᴄᴇ ᴅᴇᴀᴛʜ: &f%statistic_hours_since_death%h"
+      - "&8&l| &aᴛɪᴍᴇꜱ ᴊᴜᴍᴘᴇᴅ: &f%statistic_jump%"
+      - ""
+      
+  'kills':
+    material: NETHERITE_SWORD
+    slot: 12
+    display_name: "&#38B2FF&lKILLS"
+    lore:
+      - "&8ᴘʟᴀʏᴇʀ ꜱᴛᴀᴛꜱ"
+      - ""
+      - "&8&l| &#80CEFFᴘʟᴀʏᴇʀ ᴋɪʟʟꜱ: &f%statistic_player_kills%"
+      - ""
+
+  'deaths':
+    material: RECOVERY_COMPASS
+    slot: 13
+    display_name: "&#3AFFAE&lDEATHS"
+    lore:
+      - "&8ᴘʟᴀʏᴇʀ ꜱᴛᴀᴛꜱ"
+      - ""
+      - "&8&l| &#87FFCEᴄᴜʀʀᴇɴᴛ ᴅᴇᴀᴛʜꜱ: &f%statistic_deaths%"
+      - ""
+
+  'money':
+    material: SUNFLOWER
+    slot: 14
+    display_name: "&#FF43E7&lMONEY"
+    lore:
+      - "&8ᴘʟᴀʏᴇʀ ꜱᴛᴀᴛꜱ"
+      - ""
+      - "&8&l| &#FF91F1ᴄᴜʀʀᴇɴᴛ ʙᴀʟᴀɴᴄᴇ: &f%vault_eco_balance_formatted%"
+      - ""
+
+  'playtime':
+    material: CLOCK
+    slot: 15
+    display_name: "&#F4FF49&lPLAYTIME"
+    lore:
+      - "&8ᴘʟᴀʏᴇʀ ꜱᴛᴀᴛꜱ"
+      - ""
+      - "&8&l| &#F8FF8Eᴄᴜʀʀᴇɴᴛ ᴘʟᴀʏᴛɪᴍᴇ: &f%statistic_time_played:hours% Hours"
+      - ""
+      

@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 157.48.95.2
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1757586342527
+  login: 1757586056871
+money: '0'
+last-account-name: KROWN_GAMER
+lastlocation:
+  world: c524039a-47f3-41bc-b0b8-e4231269fff1
+  world-name: world
+  x: 6.5
+  y: 74.0
+  z: -0.5
+  yaw: 0.0
+  pitch: 0.0
+logoutlocation:
+  world: c524039a-47f3-41bc-b0b8-e4231269fff1
+  world-name: world
+  x: 0.9748165760033762
+  y: 67.0
+  z: 32.00494976684501
+  yaw: -19.26649284362793
+  pitch: -1.5001760721206665

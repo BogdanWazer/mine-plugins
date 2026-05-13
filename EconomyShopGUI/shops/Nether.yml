@@ -1,0 +1,27 @@
+pages:
+  page1:
+    gui-rows: 4
+    title: 'ɴᴇᴛʜᴇʀ '
+    items:
+      '2':
+        material: BLAZE_ROD
+        buy: 170.0
+        sell: 20.0
+        slot: 12
+      '3':
+        material: NETHER_WART
+        buy: 270.0
+        sell: 30.0
+        slot: 13
+      '4':
+        material: GHAST_TEAR
+        buy: 100.0
+        slot: 14
+      '5':
+        material: SOUL_SAND
+        buy: 350.0
+        slot: 15
+      '6':
+        material: CRYING_OBSIDIAN
+        buy: 350.0
+        slot: 16
